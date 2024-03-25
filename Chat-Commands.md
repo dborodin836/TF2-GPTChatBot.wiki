@@ -25,14 +25,73 @@ Each user has their private chat tied to their profile. This means that you can 
 
 Just like private chats, there's only one global chat available. Whether you want to interact via OpenAI or TextGenerationWebUI, you can easily switch between the two using the respective commands (`!cgpt` and `!chat`). Jump in, share your thoughts, and enjoy the conversations! 🎉🚀
 
-
-# OpenAI Commands
-## Model Usage Reference
+# OpenAI Model Usage Reference
 
 | Command | Model               |
 |---------|---------------------|
-| !gpt3   | gpt-3.5-turbo-1106   |
-| !gpt4   | gpt-4-1106-preview   |
+| !gpt3   | gpt-3.5-turbo-1106  |
+| !gpt4   | gpt-4-1106-preview  |
 | !gpt4l  | gpt-4               |
-| !cgpt   | gpt-3.5-turbo-1106   |
-| !pc     | gpt-3.5-turbo-1106   |
+| !cgpt   | gpt-3.5-turbo-1106  |
+| !pc     | gpt-3.5-turbo-1106  |
+
+# Quick Query Commands🚀
+
+Got a question that needs an answer, and that's it? This command group lets you fire off a single completion request to the OpenAI API without the hassle of long conversations. Just drop your query, get the info you need, and you're all set!
+
+| Provider             |  Commands                  |
+|----------------------|----------------------------|
+| OpenAI               | `!gpt3`, `!gpt4`, `!gpt4l` |
+| TextGenerationWebUI  | `!ai`                      |
+
+
+## Arguments:
+1. **prompt** : A required argument specifying the text prompt for generating text.
+
+
+## Usage Example:
+```
+CommandName [Options] <Argument1>
+```
+
+![Quick Query Commands Usage Exmaple](https://ucarecdn.com/655e590a-1664-4424-8123-ae3a4e546ee3/Screenshot_51.png)
+
+## Options:
+Options are not required and can be used in any combination, but I recomend using only one roleplay prompt at once.
+
+- **`\<model>`**: AI will behave like selected character. You can find a comprehensive collection of prompts in the Prompt section of this Wiki.
+- **`\l`**: The program automatically requires ChatGPT to restrict its responses to 250 characters by default. This option removes this restriction. I would advise against using this option due to the chat limitations in TF2.
+- **`\stats`**: Collects important information related to a player's performance in game, collects data on kills, deaths, and the number of hours a player has spent playing the game on the Steam platform. Additionally, can also gather data about a player's country of origin, real name, and account age.
+
+## Details
+
+### !gpt3
+
+#### Description:
+
+High-speed, cost-effective OpenAI command intended for use with leveraging GPT-3 models.
+
+---
+
+### !gpt4
+
+#### Description:
+An OpenAI command powered by advanced GPT-4 models. Delivers cost-effective and well-rounded results surpassing the capabilities of the `!gpt3` command.
+
+> [!TIP]
+> When in doubt, opt for this command.
+
+---
+
+### !gpt4l
+
+#### Description:
+
+OpenAI command that leverages the powerful `gpt-4` model. While it may be slow and costly, it offers top-notch results.
+
+---
+
+### !ai
+
+#### Description:
+Generates text using the TextGeneratioWebUI API, offering access to a variety of large language models
