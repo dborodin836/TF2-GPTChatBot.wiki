@@ -94,4 +94,110 @@ OpenAI command that leverages the powerful `gpt-4` model. While it may be slow a
 ### !ai
 
 #### Description:
-Generates text using the TextGeneratioWebUI API, offering access to a variety of large language models
+Generates text using the TextGenerationWebUI API, offering access to a variety of large language models
+
+# Chat Commands 🗨️
+
+This command bundle is your go-to for keeping the conversation flowing. You can ask multiple questions, share thoughts, and dive deep into topics while your chat history remains intact for seamless interactions. Feel free to explore, engage, and connect without limitations!
+
+> [!IMPORTANT]
+> To clear the chat, you can use the `!clear` command. For further information, please refer to the other sections of the document to learn more about its functionality.
+
+| Provider             |  Commands       |
+|----------------------|-----------------|
+| OpenAI               | `!cgpt`, `!pc`  |
+| TextGenerationWebUI  | `!chat`, `!pcc` |
+
+## Arguments:
+1. **prompt** : A required argument specifying the text prompt for generating text.
+
+
+## Usage Example:
+```
+CommandName [Options] <Argument1>
+```
+
+## Options:
+Options are not required and can be used in any combination, but I recomend using only one roleplay prompt at once.
+
+- **`\<model>`**: AI will behave like selected character. You can find a comprehensive collection of prompts in the Prompt section of this Wiki.
+- **`\clear`**: This command will attempt to clear the bot's behavior. Please note that this may not work as intended because the AI can pick up behavior from its previous responses.
+- **`\l`**: The program automatically requires ChatGPT to restrict its responses to 250 characters by default. This option removes this restriction. I would advise against using this option due to the chat limitations in TF2.
+- **`\stats`**: Collects important information related to a player's performance in game, collects data on kills, deaths, and the number of hours a player has spent playing the game on the Steam platform. Additionally, can also gather data about a player's country of origin, real name, and account age.
+
+## Details
+
+### !cgpt
+
+#### Description:
+
+OpenAI command intended to use to interact with global chat.
+
+---
+
+### !pc
+
+#### Description:
+
+OpenAI command intended to use to interact with private chat.
+
+---
+
+### !chat
+
+#### Description:
+
+TextGenerationWebUI command intended to use to interact with global chat.
+
+---
+
+### !pcc
+
+#### Description:
+
+TextGenerationWebUI command intended to use to interact with private chat.
+
+---
+
+# All-Purpose and Other Commands🛠️
+This command group is your go-to hub for managing the program, interacting with all Language Model Providers, and even kicking back with some fun stuff.
+
+|  Commands       |
+|-----------------|
+| `!clear`        |
+| `!rtd`          |
+| `!gh`           |
+
+## !clear
+
+### Description:
+Clears the chat history. Calling without arguments clears own private chat history for any user.
+
+
+### Usage Example:
+```
+!clear [Options]
+```
+
+### Options:
+Options are not required and can be used in any combination, but I recomend using only one roleplay prompt at once.
+
+- **`\global` (admin only)**: Clears global chat history.
+- **`\user='<username>'` (admin only)**: Clears private chat history for the specified user.
+
+## !rtd
+
+### Description:
+Sends a random link to a YouTube meme or rickroll. The mode can be set in the `config.ini` file. This command takes no arguments or options. Simply type `!rtd` in the chat or catch those poor souls who forgot that they're on a Valve Casual server 😈
+
+### Mode
+- Mode 1: Sends a Rickroll.
+
+- Mode 2: Sends a random link to a YouTube meme.
+> [!NOTE]
+> You set your own list of video. Just edit `vids.txt` file.
+
+## !gh
+
+### Description:
+Sends the [link](https://bit.ly/tf2-gpt3) to this repository. That's it!
