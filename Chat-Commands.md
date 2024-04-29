@@ -17,13 +17,13 @@ Users have the flexibility to enable or disable specific providers, with OpenAI 
 
 In this community, chats are divided into two main categories: **Global** and **Private**.
 
-- **Global Chats** (`!cgpt` and `!chat`): 🌍 These are accessible to all users on the server. It's the go-to spot for sharing thoughts, engaging in discussions, and having a good time together.
+- **Global Chats** (`!cgpt`, `!chat` & `!gc`): 🌍 These are accessible to all users on the server. It's the go-to spot for sharing thoughts, engaging in discussions, and having a good time together.
 
-- **Private Chats** (`!pc` and `!pcc`): 🤫 These are your personal zone where you can have uninterrupted conversations. Keep in mind, though, that even though it's private, others might still see it. 👀
+- **Private Chats** (`!pc`, `!pcc` & `!gpc`): 🤫 These are your personal zone where you can have uninterrupted conversations. Keep in mind, though, that even though it's private, others might still see it. 👀
 
-Each user has their private chat tied to their profile. This means that you can effortlessly switch between the OpenAI private chat (`!pc`) and the custom private chat on TextGenerationWebUI (`!pcc`). While this feature might not always be in high demand, it's there for your convenience.
+Each user has their private chat tied to their profile. This means that you can effortlessly switch between different LLM Providers. While this feature might not always be in high demand, it's there for your convenience.
 
-Just like private chats, there's only one global chat available. Whether you want to interact via OpenAI or TextGenerationWebUI, you can easily switch between the two using the respective commands (`!cgpt` and `!chat`). Jump in, share your thoughts, and enjoy the conversations! 🎉🚀
+Just like private chats, there's only one global chat available. Whatever LLM provider you want to interact with, you can easily switch between using the respective commands. Jump in, share your thoughts, and enjoy the conversations! 🎉🚀
 
 # OpenAI Model Usage Reference
 
@@ -43,7 +43,7 @@ Got a question that needs an answer, and that's it? This command group lets you 
 |----------------------|----------------------------|
 | OpenAI               | `!gpt3`, `!gpt4`, `!gpt4l` |
 | TextGenerationWebUI  | `!ai`                      |
-
+| GroqCloud            | `!g`                       |
 
 ## Arguments:
 1. **prompt** : A required argument specifying the text prompt for generating text.
@@ -96,6 +96,13 @@ OpenAI command that leverages the powerful `gpt-4` model. While it may be slow a
 #### Description:
 Generates text using the TextGenerationWebUI API, offering access to a variety of large language models
 
+---
+
+### !g
+
+#### Description:
+Generates text using the GroqCloud API, offering access to a variety of large language models
+
 # Chat Commands 🗨️
 
 This command bundle is your go-to for keeping the conversation flowing. You can ask multiple questions, share thoughts, and dive deep into topics while your chat history remains intact for seamless interactions. Feel free to explore, engage, and connect without limitations!
@@ -107,6 +114,7 @@ This command bundle is your go-to for keeping the conversation flowing. You can 
 |----------------------|-----------------|
 | OpenAI               | `!cgpt`, `!pc`  |
 | TextGenerationWebUI  | `!chat`, `!pcc` |
+| GroqCloud            | `!gc`, `!gpc`   |
 
 ## Arguments:
 1. **prompt** : A required argument specifying the text prompt for generating text.
@@ -159,6 +167,22 @@ TextGenerationWebUI command intended to use to interact with private chat.
 
 ---
 
+### !gc
+
+#### Description:
+
+GroqCloud command intended to use to interact with global chat.
+
+---
+
+### !gpc
+
+#### Description:
+
+GroqCloud command intended to use to interact with private chat.
+
+---
+
 # All-Purpose and Other Commands🛠️
 This command group is your go-to hub for managing the program, interacting with all Language Model Providers, and even kicking back with some fun stuff.
 
@@ -195,7 +219,7 @@ Sends a random link to a YouTube meme or rickroll. The mode can be set in the `c
 
 - Mode 2: Sends a random link to a YouTube meme.
 > [!NOTE]
-> You set your own list of video. Just edit `vids.txt` file.
+> You can set your own list of video. Just edit `vids.txt` file.
 
 ## !gh
 
