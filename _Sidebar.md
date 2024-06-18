@@ -3,6 +3,7 @@
   * [Overview](./Chat-Commands#overview)
   * [Chat System Basics](./Chat-Commands#chat-system-basics)
   * [OpenAI Model Usage Reference](./Chat-Commands#openai-model-usage-reference)
+  * [Command Builder 🚧](https://github.com/dborodin836/TF2-GPTChatBot/wiki/Command-Builder)
   * [Quick Query Commands🚀](./Chat-Commands#quick-query-commands)
     * [!gpt3](./Chat-Commands#gpt3)
     * [!gpt4](./Chat-Commands#gpt4)
