@@ -62,6 +62,7 @@ Options are not required and can be used in any combination, but I recomend usin
 - **`\<model>`**: AI will behave like selected character. You can find a comprehensive collection of prompts in the Prompt section of this Wiki.
 - **`\l`**: The program automatically requires ChatGPT to restrict its responses to 250 characters by default. This option removes this restriction. I would advise against using this option due to the chat limitations in TF2.
 - **`\stats`**: Collects important information related to a player's performance in game, collects data on kills, deaths, and the number of hours a player has spent playing the game on the Steam platform. Additionally, can also gather data about a player's country of origin, real name, and account age.
+- **`\img`**: Sends screenshot of the primary monitor. Monitor and image detail can be changes using `img-detail` and `img-screen-id` options. OpenAI provider is the only one supported right now. This option is disable by default, to enable set `allow-img` option to `true` in appropriate command in `commands.yaml` file. Model must support image input (e.g. `gpt-4o`).
 
 ## Details
 
@@ -132,6 +133,7 @@ Options are not required and can be used in any combination, but I recomend usin
 - **`\clear`**: This command will attempt to clear the bot's behavior. Please note that this may not work as intended because the AI can pick up behavior from its previous responses.
 - **`\l`**: The program automatically requires ChatGPT to restrict its responses to 250 characters by default. This option removes this restriction. I would advise against using this option due to the chat limitations in TF2.
 - **`\stats`**: Collects important information related to a player's performance in game, collects data on kills, deaths, and the number of hours a player has spent playing the game on the Steam platform. Additionally, can also gather data about a player's country of origin, real name, and account age.
+- **`\img`**: Sends a screenshot of the primary monitor. The monitor and image details can be changed using the `img-detail` and `img-screen-id` options. The OpenAI provider is the only one supported right now. This option is disabled by default. To enable it, set the `allow-img` option to `true` in the appropriate command in the `commands.yaml` file. The model must support image input (e.g., `gpt-4o`).
 
 ## Details
 
