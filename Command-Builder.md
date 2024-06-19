@@ -111,6 +111,9 @@ Command settings are used to change the behaviour of the command without changin
               <li>allow-long            </li>
               <li>enable-hard-limit     </li>
               <li>hard-limit-length     </li>
+              <li>allow-img             </li>
+              <li>img-detail            </li>
+              <li>img-screen-id         </li>
             </ul></td>
         </tr>
         <tr>
@@ -135,6 +138,9 @@ Command settings are used to change the behaviour of the command without changin
 | `allow-long`             | boolean | `True`  | Sets whether user allowed to use `\l` argument in chat.                                                                                                                                                                                                                                                                                                                                                              |
 | `enable-hard-limit`      | boolean | `True`  | If set to `True` message will stripped after the amount of characters specified by `hard-limit-length`. Recommend to keep enabled to prevent model from flooding chat with text and getting you muted in chat. [More info](https://github.com/dborodin836/TF2-GPTChatBot/wiki/FAQ#program-has-stopped-working-and-i-are-unable-to-type-in-the-chat-but-i-can-still-see-messages-in-the-program-window-what-can-i-do) |
 | `hard-limit-length`      | number  |  `300`  | Sets the amount of characters for `enable-hard-limit` command. This approximately equals to 3 chat messages.                                                                                                                                                                                                                                                                                                         |
+| `allow-img`              | boolean | `False` | Sets whether user allowed to use `\img` argument in chat.                                                                                                                                                                                                                                                                                                         |
+| `img-detail`             | string  |  `low`  | Set the image quality to either `low` or `high`.                                                                                                                                                                                                                                                                                                                                                                     |
+| `img-screen-id`          | number  |   `1`   | Sets the monitor id.                                                                                                                                                                                                                                                                                                                                                                                                 |
 
 # Command Traits
 
